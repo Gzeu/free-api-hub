@@ -1,0 +1,12 @@
+# GitHub Agent Lab — .gitignore propus (verifică înainte de aplicare)
+node_modules/
+dist/
+build/
+coverage/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+.idea/
+.vscode/
